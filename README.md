@@ -1,4 +1,4 @@
-# MyTunes - Spotify Inspired Music Player
+<img width="902" height="576" alt="image" src="https://github.com/user-attachments/assets/2c89e4d1-6a2a-49a1-83f9-34ec7a672639" /># MyTunes - Spotify Inspired Music Player
 
 A modern Spotify-style music player built using HTML, CSS, and JavaScript.
 
@@ -29,6 +29,9 @@ A modern Spotify-style music player built using HTML, CSS, and JavaScript.
 - `index.html` → Main structure
 - `songs/` → Audio files
 - `images/` → Album artwork
+  
+  <img width="902" height="576" alt="image" src="https://github.com/user-attachments/assets/ab82e49e-479f-42b7-89b9-36d48ccb5401" />
+
 
 ## Learning Outcomes
 This project helped in understanding:
